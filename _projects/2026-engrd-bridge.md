@@ -4,6 +4,8 @@ title: "2026 ENGRD Bridge"
 description: "Design and weight reduction of a pedestrian truss bridge."
 permalink: /projects/2026-engrd-bridge/
 featured: true
+image: /bridge-12.png
+imagealt: Final pedestrian bridge design
 ---
 
 ## Project Overview
