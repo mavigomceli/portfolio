@@ -1,4 +1,3 @@
-
 ---
 title: "2026 ENGRD Bridge"
 description: "Design and optimization of a lightweight pedestrian bridge."
